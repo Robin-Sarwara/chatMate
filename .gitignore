@@ -1,0 +1,45 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs / caches
+.dist/
+dist/
+build/
+.vite/
+.cache/
+coverage/
+.temp/
+.tmp/
+.next/
+out/
+
+# Environment files (keep examples only)
+.env
+.env.*
+!*.env.example
+backend/.env
+chatMate/.env
+
+# Local overrides / secrets
+*.local
+*.secret
+*.pem
+
+# Logs
+logs/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# DB dumps / misc
+*.sqlite
+*.sqlite-journal
+dump.rdb

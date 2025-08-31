@@ -1,0 +1,32 @@
+{
+  "name": "chatmate",
+  "version": "1.0.0",
+  "description": "ChatMate - Full Stack Chat Application",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd chatMate && npm run dev",
+    "start": "concurrently \"npm run server:start\" \"npm run client:build\"",
+    "server:start": "cd backend && npm start",
+    "client:build": "cd chatMate && npm run build",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd chatMate && npm install",
+    "install:all": "npm run install:backend && npm run install:frontend"
+  },
+  "keywords": [
+    "chat",
+    "react",
+    "node",
+    "express",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^8.2.2",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  }
+}
